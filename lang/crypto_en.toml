@@ -1,0 +1,4 @@
+module_crypto = "Crypto"
+
+mt_crypto_overview = "cryptos"
+md_crypto_overview = "Overview of crypto"
